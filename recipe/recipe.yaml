@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.3.1"
+  version: "4.3.2"
 
 package:
   name: stepup
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/stepup/stepup-${{ version }}.tar.gz
-  sha256: a7e1ce42e83aeb02308edb19dd14d3a9b124bbb367a3886b00e54e5ee057158d
+  sha256: ca3dddf7fb0e8f548616b0727c79fc989aff20acbed79ca89e696ab8fa162142
 
 build:
   number: 0
